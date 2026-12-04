@@ -1,0 +1,11 @@
+newmtl DarkWood
+Kd 0.1301 0.0581 0.0291
+
+newmtl LightWood
+Kd 0.1907 0.0837 0.0410
+
+newmtl Steel
+Kd 0.3010 0.3216 0.3517
+
+newmtl LightSteel
+Kd 0.3697 0.3928 0.4316
